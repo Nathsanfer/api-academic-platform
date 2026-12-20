@@ -1,4 +1,4 @@
-package com.academicplatform.api.models;
+package com.academicplatform.api.enums;
 
 public enum StatusUsuario {
     ATIVO, INATIVO

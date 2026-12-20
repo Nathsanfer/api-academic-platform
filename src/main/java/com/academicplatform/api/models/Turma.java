@@ -5,6 +5,8 @@ package com.academicplatform.api.models;
 import jakarta.persistence.*;
 import java.util.List;
 
+import com.academicplatform.api.enums.StatusTurma;
+
 @Entity
 @Table(name = "turmas")
 public class Turma {
