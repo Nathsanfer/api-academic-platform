@@ -17,6 +17,9 @@ public class Usuario {
     @Column(nullable = false, length = 100)
     private String nome;
 
+    @Column(nullable = false, length = 11)
+    private int telefone;
+
     @Column(nullable = false, unique = true, length = 100)
     private String email;
 
@@ -30,6 +33,10 @@ public class Usuario {
     @Enumerated(EnumType.STRING)
     @Column(nullable = false, length = 20)
     private StatusUsuario status = StatusUsuario.ATIVO;
+
+    @ManyToOne
+    @JoinColumn(name = "turma-id")
+    private Turma turma;
 
     // Construtors
 
