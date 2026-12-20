@@ -3,6 +3,7 @@ package com.academicplatform.api.models;
 // Importação das bibliotecas e componentes
 
 import jakarta.persistence.*;
+import java.util.List;
 
 @Entity
 @Table(name = "turmas")
@@ -29,6 +30,9 @@ public class Turma {
     @Enumerated(EnumType.STRING)
     @Column(nullable = false)
     private StatusTurma status = StatusTurma.ATIVA;
+
+    @OneToMany(mappedBy = "turma")
+    private List<Usuario> usuarios;
 
     // Construtors
 
@@ -84,4 +88,11 @@ public class Turma {
         this.status = status;
     }
 
+    public List<Usuario> getUsuarios() {
+    return usuarios;
+    }
+
+    public void setUsuarios(List<Usuario> usuarios) {
+        this.usuarios = usuarios;
+    }
 }
