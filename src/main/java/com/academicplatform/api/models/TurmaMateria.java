@@ -3,6 +3,7 @@ package com.academicplatform.api.models;
 // Importação das bliotecas e componentes
 
 import jakarta.persistence.*;
+import java.util.List;
 
 @Entity
 @Table(name = "turmas-materias")
@@ -25,6 +26,9 @@ public class TurmaMateria {
     @ManyToOne
     @JoinColumn(name = "professor-id", nullable = false)
     private Usuario professor;
+
+    @OneToMany(mappedBy = "turmaMateria")
+    private List<Conteudo> conteudos;
 
     // Construtors
 
