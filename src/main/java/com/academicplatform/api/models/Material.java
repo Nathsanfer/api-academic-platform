@@ -4,6 +4,8 @@ package com.academicplatform.api.models;
 
 import jakarta.persistence.*;
 
+import com.academicplatform.api.enums.TipoMaterial;
+
 @Entity
 @Table(name = "materiais")
 public class Material {
