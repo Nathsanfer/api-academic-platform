@@ -76,11 +76,11 @@ public class Turma {
         this.ano = ano;
     }
 
-    public statusTurma getStatus() {
+    public StatusTurma getStatus() {
         return status;
     }
 
-    public void setStatus(statusTurma status) {
+    public void setStatus(StatusTurma status) {
         this.status = status;
     }
 
