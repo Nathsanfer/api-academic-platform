@@ -24,7 +24,7 @@ public class Turma {
     private String nome;
 
     @Column(nullable = false)
-    private int semestre;
+    private int semestre = 1;
 
     @Column(nullable = false)
     private int ano;
