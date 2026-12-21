@@ -1,11 +1,11 @@
 package com.academicplatform.api.models;
 
-import java.time.LocalTime;
-
 // Importação das bibliotecas e componentes
 
 import jakarta.persistence.*;
 import java.time.LocalDateTime;
+
+import com.academicplatform.api.enums.TipoEvento;
 
 @Entity
 @Table(name = "eventos")
@@ -43,7 +43,7 @@ public class Evento {
     public Evento() {}
     
     // Getters e Setters
-    
+
     public Long getId() {
         return id;
     }
