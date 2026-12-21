@@ -5,6 +5,8 @@ package com.academicplatform.api.models;
 import jakarta.persistence.*;
 import java.time.LocalTime;
 
+import com.academicplatform.api.enums.DiaSemana;
+
 @Entity
 @Table(name = "horarios-aulas")
 public class HorarioAula {
