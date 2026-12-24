@@ -37,7 +37,11 @@ public class SecurityConfig {
             .authorizeHttpRequests(auth -> auth
                 
                 // Rotas públicas de autenticação 
-                .requestMatchers("/api/auth/**"). permitAll()
+                .requestMatchers(
+                    "/swagger-ui.html",
+                    "/swagger-ui/**",
+                    "/v3/api-docs/**"
+                ). permitAll()
 
                 // Documentação Swagger
                 .requestMatchers(
