@@ -21,7 +21,7 @@ public class Usuario {
     private String nome;
 
     @Column(nullable = false, length = 11)
-    private int telefone;
+    private String telefone;
 
     @Column(nullable = false, unique = true, length = 100)
     private String email;
@@ -61,6 +61,14 @@ public class Usuario {
 
     public void setNome(String nome) {
         this.nome = nome;
+    }
+
+    public String getTelefone() {
+        return telefone;
+    }
+
+    public void setTelefone(String telefone) {
+        this.telefone = telefone;
     }
 
     public String getEmail() {
