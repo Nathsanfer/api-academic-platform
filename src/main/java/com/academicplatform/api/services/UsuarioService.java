@@ -62,6 +62,7 @@ public class UsuarioService {
     }
 
     // Listar todos os usuários
+
     @Transactional(readOnly = true)
     public List<UsuarioResponseDTO> listarUsuario() {
         
@@ -72,6 +73,7 @@ public class UsuarioService {
     }
 
     // Buscar usuário por ID
+
     @Transactional(readOnly = true)
     public UsuarioResponseDTO buscarUsuarioPorId(Long id) {
         
@@ -85,6 +87,7 @@ public class UsuarioService {
     } 
 
     // Atualizar usuário
+
     @Transactional
     public UsuarioResponseDTO atualizarUsuario(
             Long id,
@@ -115,6 +118,7 @@ public class UsuarioService {
     }
 
     // Converter entidade para DTO de resposta
+    
     private UsuarioResponseDTO converterParaResponseDTO(Usuario usuario) {
 
         return new UsuarioResponseDTO(
